@@ -1,0 +1,211 @@
+/* Add spacing between action buttons in table rows */
+.actions-inline form {
+    margin-right: 8px;
+    display: inline-block;
+}
+/* Global */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+:root {
+    --sidebar-bg: #23324a;
+    --accent: #2196f3;
+    --card-bg: #ffffff;
+    --muted: #6b7280;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #e3f2fd 0%, #fce4ec 100%);
+}
+
+/* === Sidebar enhancements === */
+.sidebar {
+    width: 240px;
+    background: var(--sidebar-bg);
+    color: white;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+/* User Profile Section */
+.sidebar .user {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .user h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+}
+
+/* Links section */
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .nav-link.active {
+    background-color: var(--accent);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* The rest of the original code */
+.main {
+    flex: 1;
+    padding: 28px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+}
+
+.form-grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+input[type="text"], input[type="number"], input[type="email"], textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    font-size: 15px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn.add {
+    background: #10b981;
+    color: #fff;
+}
+
+.btn.edit {
+    background: #0284c7;
+    color: #fff;
+}
+
+.btn.delete {
+    background: #ef4444;
+    color: #fff;
+}
+
+.message {
+    margin: 12px 0;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+}
+
+.table th, .table td {
+    padding: 10px;
+    border-bottom: 1px solid #eef2f7;
+    text-align: center;
+}
+
+.small-btn {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.small-btn.edit {
+    background: #0284c7;
+    color: #fff;
+
+}
+
+.small-btn.delete {
+    background: #ef4444;
+    color: #fff;
+}
+.small-btn.truncate {
+    background: #f30808;
+    color: #fff;
+}
+
+@media(max-width:800px) {
+    .sidebar {
+        display: none
+    }
+
+    .main {
+        padding: 16px
+    }
+}
+.message.error {
+    background: #fecaca;
+    color: #991b1b;
+    border: 1px solid #f87171;
+}
